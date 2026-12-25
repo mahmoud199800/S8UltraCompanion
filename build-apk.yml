@@ -31,9 +31,7 @@ steps:
     run: unzip -q S8UltraCompanion-cloud-build.zip
 
   - name: Build APK
-    run: |
-      cd S8UltraCompanion
-      gradle --no-daemon assembleDebug
+    run: unzip -q S8UltraCompanion-QR.zip
 
   - name: Upload APK
     uses: actions/upload-artifact@v4
